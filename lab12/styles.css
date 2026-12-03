@@ -50,7 +50,7 @@ footer{
 .contactrow1, .contactrow2{
     display: flex;
     justify-content: space-around;
-    background-color:#fad0d6;
+    background-color: #e79bbb;
     border-radius: 15px;
     padding-top: 20px;
     margin: 0 30px 30px 30px;
