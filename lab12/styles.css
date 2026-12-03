@@ -1,5 +1,5 @@
 body{
-    background-color:#73af7b;
+    background-color:#54a35f;
 }
 
 
@@ -16,12 +16,12 @@ h1, h2{
 }
 
 nav{
-    background-color:#e7bcce;
+    background-color:#e79bbb;
     padding: 10px;
 }
 
 nav a {
-    color: #a681e2
+    color: #5929a5
 }
 
 nav a:hover {
