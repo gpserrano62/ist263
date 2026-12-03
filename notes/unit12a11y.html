@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A11y</title>
+
+    <style>
+        .skip{
+            background-color:#ffa500;
+            padding:8px;
+            border:2px solid #000000;
+            position: absolute; /* positions relative to top left of the viewport */
+            left: -9999px; /* pushes item off of the screen */
+            top: 10px;
+            text-decoration: none;
+        }
+
+        .skip:focus{  /* focus is when its tabbed to */
+            left: 10px;
+        }
+        h1 {
+            font-family: "Bungee", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+    </style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet"><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <h1>Accessibility</h1>
+    <a href="#skip" class="skip">Skip to Content</a>
+    <nav>
+        <a href="https://www.amazon.com" tabindex="3">Amazon</a><br>
+        <a href="https://www.apple.com" tabindex="2">Apple</a><br>
+        <a href="https://www.microsoft.com" tabindex="1">Microsoft</a>
+    </nav>
+
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    <p id="skip">This is the main content of the site.</p>
+</body>
+</html>
