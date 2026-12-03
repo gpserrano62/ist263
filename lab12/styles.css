@@ -4,24 +4,24 @@ body{
 
 
 p, li{
-    color:#F3F3F3;
+    color:#000000;
 }
 
 a{
-    color:#A82F61;
+    color:#000000;
 }
 
 h1, h2{
-    color:#F3F3F3;
+    color:#8b1f43;
 }
 
 nav{
-    background-color:#e79bbb;
+    background-color:#8b1f43;
     padding: 10px;
 }
 
 nav a {
-    color: #5929a5
+    color: #FFFFFF;
 }
 
 nav a:hover {
@@ -50,7 +50,7 @@ footer{
 .contactrow1, .contactrow2{
     display: flex;
     justify-content: space-around;
-    background-color: #e79bbb;
+    background-color: #972052;
     border-radius: 15px;
     padding-top: 20px;
     margin: 0 30px 30px 30px;
