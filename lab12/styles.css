@@ -1,5 +1,5 @@
 body{
-    background-color:#54a35f;
+    background-color:#63d172;
 }
 
 
@@ -12,16 +12,16 @@ a{
 }
 
 h1, h2{
-    color:#8b1f43;
+    color:#80022c;
 }
 
 nav{
-    background-color:#8b1f43;
+    background-color:#830e35;
     padding: 10px;
 }
 
 nav a {
-    color: #FFFFFF;
+    color: #ffffff;
 }
 
 nav a:hover {
@@ -44,7 +44,7 @@ footer{
 
 
 .contactrow2 h2{
-    color:black;
+    color:#000000;
 }
 
 .contactrow1, .contactrow2{
