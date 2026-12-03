@@ -1,5 +1,5 @@
 body{
-    background-color:#63d172;
+    background-color:#4ad35c;
 }
 
 
@@ -12,7 +12,7 @@ a{
 }
 
 h1, h2{
-    color:#80022c;
+    color:#650020;
 }
 
 nav{
@@ -43,17 +43,22 @@ footer{
 }
 
 
-.contactrow2 h2{
-    color:#000000;
-}
 
 .contactrow1, .contactrow2{
     display: flex;
     justify-content: space-around;
-    background-color: #972052;
+    background-color:#740D3A;   
     border-radius: 15px;
     padding-top: 20px;
     margin: 0 30px 30px 30px;
+}
+
+.contactrow2 {
+    color: #ffffff;
+}
+
+.contactrow2 h2,.contactrow2 label, .contactrow2 b, .contactrow1 p, .contactrow1 a{
+    color: #ffffff;
 }
 
 .email{
