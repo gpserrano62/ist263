@@ -16,14 +16,12 @@ h1, h2{
 }
 
 nav{
-    background-color:#801333;
+    background-color:#740D3A;
     padding: 10px;
 }
 
 nav a {
     color: #ffffff;
-     font-size: 1.2rem; 
-     font-weight: bold;
 }
 
 nav a:hover {
