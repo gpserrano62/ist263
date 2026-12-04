@@ -32,6 +32,10 @@ nav {
     margin-bottom: 30px
 }
 
+nav span {
+    color: #ffffff;
+}
+
 .quote{
     float:right;
 }
