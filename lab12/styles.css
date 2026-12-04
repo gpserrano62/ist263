@@ -12,11 +12,11 @@ a{
 }
 
 h1, h2{
-    color:#e25167;
+    color:#801333;
 }
 
 nav{
-    background-color:#ee7184;
+    background-color:#D81B60;
     padding: 10px;
 }
 
@@ -25,7 +25,7 @@ nav a {
 }
 
 nav a:hover {
-    background-color: #68B2F8;
+    background-color: #1565C0;
 }
 
 nav {
