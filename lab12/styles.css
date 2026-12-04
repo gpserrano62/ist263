@@ -18,6 +18,8 @@ h1, h2{
 nav{
     background-color:#740D3A;
     padding: 10px;
+    margin-bottom: 30px;
+    display: flex;
 }
 
 nav a {
@@ -28,9 +30,6 @@ nav a:hover {
     background-color: #1565C0;
 }
 
-nav {
-    margin-bottom: 30px
-}
 
 nav span {
     color: #ffffff;
@@ -45,7 +44,6 @@ footer{
     justify-content: space-between;
     align-items: center;
 }
-
 
 
 .contactrow1, .contactrow2{
@@ -81,9 +79,6 @@ footer{
     flex-wrap: wrap;
 }
 
-nav{
-    display: flex
-}
 
 @media screen and (max-width: 800px){
     nav{
