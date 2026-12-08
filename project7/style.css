@@ -44,6 +44,14 @@ header h1, .mainblurb{
     margin-bottom: 20px;
 }
 
+.govrec, .tylerrec, .hsrec, .steverec, .szarec, .dtorec{
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    border: 3px dotted #e69895;
+}
+
 header h1{
     background-color:#ebf2fa ;
     border-radius: 10px;
@@ -78,3 +86,13 @@ header h1{
     margin-bottom: 30px;
 }
 
+img{
+    max-width: 40%;
+    height: auto;
+}
+
+
+.steve3, .tylerimg2, .sza1, .hsimg1, .dt1{
+    max-width: 20%;
+    height: auto;
+}
