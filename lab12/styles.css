@@ -1,5 +1,5 @@
 body{
-    background-color:#4ad35c;
+    background-color:#9CAF88;
 }
 
 
@@ -12,12 +12,14 @@ a{
 }
 
 h1, h2{
-    color:#650020;
+    color:#801333;
 }
 
 nav{
-    background-color:#830e35;
+    background-color:#740D3A;
     padding: 10px;
+    margin-bottom: 30px;
+    display: flex;
 }
 
 nav a {
@@ -25,11 +27,12 @@ nav a {
 }
 
 nav a:hover {
-    background-color: #68B2F8;
+    background-color: #1565C0;
 }
 
-nav {
-    margin-bottom: 30px
+
+nav span {
+    color: #ffffff;
 }
 
 .quote{
@@ -41,7 +44,6 @@ footer{
     justify-content: space-between;
     align-items: center;
 }
-
 
 
 .contactrow1, .contactrow2{
@@ -77,9 +79,6 @@ footer{
     flex-wrap: wrap;
 }
 
-nav{
-    display: flex
-}
 
 @media screen and (max-width: 800px){
     nav{
