@@ -6,14 +6,40 @@
    <link rel="stylesheet" href="style.css">
   <title>My Concert Experiences</title>
 </head>
+
 <body>
   <header>
     <nav>
-      <a href="index.html">Home</a> 
-      <a href="rankings.html">Rankings &amp; Reviews</a> 
-      <a href="recommendations.html">Recommendations</a>
-    </nav>
-    <h1>Gabriellas Concert Experiences & Rankings</h1>
+  <div class="dropdown">
+    <button class="dropbtn">Home &#9662;</button>
+    <div class="dropdown-content">
+      <a href="index.html">Home page</a>
+      <a href="index.html#concerts_attended">Concerts I've Attended</a>
+      <a href="index.html#venue_list">Venue List</a>
+    </div>
+  </div>
+
+  <div class="dropdown">
+    <button class="dropbtn">Rankings &amp; Reviews &#9662;</button>
+    <div class="dropdown-content">
+      <a href="rankings.html">Rankings page</a>
+      <a href="rankings.html#concert_rankings">Concert Rankings</a>
+      <a href="rankings.html#venue_rankings">Venue Rankings</a>
+    </div>
+  </div>
+
+  <div class="dropdown">
+    <button class="dropbtn">Recommendations &#9662;</button>
+    <div class="dropdown-content">
+      <a href="recommendations.html">Recommendations page</a>
+      <a href="recommendations.html#recommendations">Recommendations</a>
+      <a href="recommendations.html#tips">Tips</a>
+      <a href="recommendations.html#photo_gallery">Photo Gallery</a>
+    </div>
+  </div>
+</nav>
+
+    <h1>Gabriellas Concert Experiences &amp; Rankings</h1>
   </header>
 
   <main>
@@ -24,7 +50,7 @@
 
     <img src="../project/projectimgs/steve3.JPG" alt="photo from steve lacy concert" class="steve3">
 
-    <section>
+    <section id="concerts_attended">
       <h2>Concerts I've Attended</h2>
       <ul>
         <li>Tame Impala</li>
@@ -36,11 +62,15 @@
         <li>Travis Scott</li>
         <li>Daniel Caesar</li>
         <li>DJO</li>
+        <li>Harry Styles</li>
+        <li>SZA</li>
+        <li>Steve Lacy</li>
+        <li>Selena Gomez</li>
         <li>GOV BALL - Wallows, Conan Gray, Young Miko, Olivia Rodrigo</li>
       </ul>
     </section>
 
-    <section>
+    <section id="venue_list">
       <h2>Venue List</h2>
       <ul>
         <li>Madison Square Garden</li>
@@ -58,6 +88,7 @@
   <footer>
     <p>&copy; 2026</p>
   </footer>
+  <script src="nav.js"></script>
 </body>
 </html>
 

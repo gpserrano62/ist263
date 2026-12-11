@@ -44,7 +44,7 @@ header h1, .mainblurb{
     margin-bottom: 20px;
 }
 
-.govrec, .tylerrec, .hsrec, .steverec, .szarec, .dtorec{
+.govrec, .tylerrec, .hsrec, .steverec, .szarec, .dtorec, .clairorec, .tprec, .cgrec, .tsrec, .dcrec, .djorec, .mtrec, .sgrec, .msgrec, .bcrec, .fmrec, .tdmrec, .fhsrec, .fmcrec, .webrec, .termfiverec{
     padding: 10px;
     display: flex;
     align-items: center;
@@ -57,18 +57,6 @@ header h1{
     border-radius: 10px;
 }
 
-@media (max-width: 768px){
-    nav ul{
-        flex-direction: column;
-        align-items: center;
-    }
-    .recs, .tips{
-        flex-direction: column;
-    }
-    .text1, .text2{
-        justify-content: center;
-    }
-}
 
 .row1{
     display: flex;
@@ -91,8 +79,90 @@ img{
     height: auto;
 }
 
+.steve3{
+    display: block;
+    margin: 0 auto 20px;
+}
 
-.steve3, .tylerimg2, .sza1, .hsimg1, .dt1{
+
+.steve2, .tylerimg2, .sza1, .hsimg1, .dt1, .clairo1, .tp2, .gambino1, .ts1, .dc1, .djo1, .mt1, .hsimg, .dc2, .gov2, .metlife, .djo, .webhall, .mt2{
     max-width: 20%;
     height: auto;
+}
+
+
+.dropdown{
+    position: relative;
+}
+
+.dropbtn{
+    background: none;
+    border: none;
+    font: inherit;
+    padding: 14px 20px;
+    cursor: pointer;
+}
+
+.dropdown-content{
+    display: none;
+    position: absolute;
+    background-color: #edbad2;
+    min-width: 200px;
+    z-index: 100;
+}
+
+.dropdown-content a{
+    display: block;
+    padding: 10px 20px;
+}
+
+.dropdown.open .dropdown-content{
+    display: block;
+}
+
+
+.videos {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; 
+  flex-wrap: wrap;  
+  margin: 20px auto;
+  gap: 20px;
+}
+
+.videos video{
+    margin: 0 auto;
+} 
+
+@media (max-width: 768px){
+    nav{
+        flex-direction: column;
+    }
+    .recs, .tips, main section section{
+        flex-direction: column;
+    }
+    .text1, .text2{
+        justify-content: center;
+    }
+    .dropdown{
+        text-align:center;
+    }
+    .dropbtn{
+        width:100%;
+        padding:14px;
+    }
+    .dropdown-content{
+        position:static;
+        min-width: 0;
+    }
+
+    .videos video{
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    img, .steve3, .steve2, .tylerimg2, .sza1, .hsimg1, .dt1, .clairo1, .tp2, .gambino1, .ts1, .dc1, .djo1, .mt1, .hsimg, .dc2, .gov2, .metlife, .djo, .webhall, .mt2{
+    max-width: 100%;
+    }
 }

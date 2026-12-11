@@ -9,10 +9,35 @@
 <body>
   <header>
     <nav>
-      <a href="index.html">Home</a> 
-      <a href="rankings.html">Rankings &amp; Reviews</a> 
-      <a href="recommendations.html">Recommendations</a>
-    </nav>
+  <div class="dropdown">
+    <button class="dropbtn">Home &#9662;</button>
+    <div class="dropdown-content">
+      <a href="index.html">Home page</a>
+      <a href="index.html#concerts_attended">Concerts I've Attended</a>
+      <a href="index.html#venue_list">Venue List</a>
+    </div>
+  </div>
+
+  <div class="dropdown">
+    <button class="dropbtn">Rankings &amp; Reviews &#9662;</button>
+    <div class="dropdown-content">
+      <a href="rankings.html">Rankings page</a>
+      <a href="rankings.html#concert_rankings">Concert Rankings</a>
+      <a href="rankings.html#venue_rankings">Venue Rankings</a>
+    </div>
+  </div>
+
+  <div class="dropdown">
+    <button class="dropbtn">Recommendations &#9662;</button>
+    <div class="dropdown-content">
+      <a href="recommendations.html">Recommendations page</a>
+      <a href="recommendations.html#recommendations">Recommendations</a>
+      <a href="recommendations.html#tips">Tips</a>
+      <a href="recommendations.html#photo_gallery">Photo Gallery</a>
+    </div>
+  </div>
+</nav>
+
     <!--<img class="stevehero" src ="../project/projectimgs/steve1.jpeg" alt ="steve lacy preforming">-->
     <h1>Recommendations / Pros &amp; Cons</h1>
 
@@ -21,7 +46,7 @@
   <main>
     <p class="mainblurb">Here are the concerts I recommend on seeing, along with some tips to help you have a better concert experience.</p>
     
-    <section class="recs">
+    <section class="recs" id="recommendations">
       <img src="../project/projectimgs/conan.jpeg" alt="conan gray preforming at gov ball">
       <div class="text1">
       <h2>Recommendations</h2>
@@ -29,7 +54,7 @@
       </div>
     </section>
 
-    <section class="tips">
+    <section class="tips" id="tips">
       <img src="../project/projectimgs/or1.jpeg" alt="olivia rodrigo preforming at gov ball">
       <div class="text2">
       <h2>Tips</h2>
@@ -38,7 +63,7 @@
     </section>
 
     <h2 class="gallerytitle">Photo Gallery</h2>
-    <section class="photogallery">
+    <section class="photogallery" id="photo_gallery">
       <div class="row1">
       <img src="../project/projectimgs/clairo2.JPG" alt="clairo preforming at webster hall">
       <img src="../project/projectimgs/hsimg3.JPG" alt="harry styles preforming at msg">
@@ -51,17 +76,29 @@
     </div>
     </section>
 
-    <video controls width="600">
-    <!--<source src="video.mp4" type="video/mp4">
-    <source src="video.webm" type="video/webm">-->
-    Your browser does not support the video tag.
-    </video>
+  <div class="videos">
+<video controls playsinline width="300" preload="metadata">
+<source src="../project/videos/stevevid.mov" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+
+<video controls playsinline width="500" preload="metadata">
+<source src="../project/videos/tpvid.mov" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+
+<video controls playsinline width="300" preload="metadata">
+<source src="../project/videos/clairovid.mov" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+</div>
 
   </main>
 
   <footer>
     <p>&copy; 2026</p>
   </footer>
+  <script src="nav.js"></script>
 </body>
 </html>
 
