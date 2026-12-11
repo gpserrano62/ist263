@@ -1,3 +1,7 @@
+main{
+    padding: 0 20px;
+}
+
 body{
     background-color: #edd5ba;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
@@ -166,3 +170,18 @@ img{
     max-width: 100%;
     }
 }
+
+
+.skip{
+    background-color:#d079b5;
+    padding:8px;
+    border:2px solid #000000;
+    position: absolute; 
+    left: -9999px; 
+    top: 10px;
+    text-decoration: none;
+}
+
+.skip:focus{  
+    left: 10px;
+    }
